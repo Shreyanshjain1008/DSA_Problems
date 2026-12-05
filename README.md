@@ -637,5 +637,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1045-customers-who-bought-all-products](https://github.com/Shreyanshjain1008/DSA_Problems/tree/master/1045-customers-who-bought-all-products) |
 | [1148-article-views-i](https://github.com/Shreyanshjain1008/DSA_Problems/tree/master/1148-article-views-i) |
 | [1321-restaurant-growth](https://github.com/Shreyanshjain1008/DSA_Problems/tree/master/1321-restaurant-growth) |
+| [1327-list-the-products-ordered-in-a-period](https://github.com/Shreyanshjain1008/DSA_Problems/tree/master/1327-list-the-products-ordered-in-a-period) |
 | [1741-find-total-time-spent-by-each-employee](https://github.com/Shreyanshjain1008/DSA_Problems/tree/master/1741-find-total-time-spent-by-each-employee) |
 <!---LeetCode Topics End-->
