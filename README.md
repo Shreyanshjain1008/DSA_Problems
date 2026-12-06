@@ -632,6 +632,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0196-delete-duplicate-emails](https://github.com/Shreyanshjain1008/DSA_Problems/tree/master/0196-delete-duplicate-emails) |
 | [0262-trips-and-users](https://github.com/Shreyanshjain1008/DSA_Problems/tree/master/0262-trips-and-users) |
 | [0511-game-play-analysis-i](https://github.com/Shreyanshjain1008/DSA_Problems/tree/master/0511-game-play-analysis-i) |
+| [0577-employee-bonus](https://github.com/Shreyanshjain1008/DSA_Problems/tree/master/0577-employee-bonus) |
 | [0586-customer-placing-the-largest-number-of-orders](https://github.com/Shreyanshjain1008/DSA_Problems/tree/master/0586-customer-placing-the-largest-number-of-orders) |
 | [0620-not-boring-movies](https://github.com/Shreyanshjain1008/DSA_Problems/tree/master/0620-not-boring-movies) |
 | [1045-customers-who-bought-all-products](https://github.com/Shreyanshjain1008/DSA_Problems/tree/master/1045-customers-who-bought-all-products) |
