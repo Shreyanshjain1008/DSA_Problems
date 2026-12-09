@@ -640,5 +640,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1321-restaurant-growth](https://github.com/Shreyanshjain1008/DSA_Problems/tree/master/1321-restaurant-growth) |
 | [1327-list-the-products-ordered-in-a-period](https://github.com/Shreyanshjain1008/DSA_Problems/tree/master/1327-list-the-products-ordered-in-a-period) |
 | [1741-find-total-time-spent-by-each-employee](https://github.com/Shreyanshjain1008/DSA_Problems/tree/master/1741-find-total-time-spent-by-each-employee) |
+| [1934-confirmation-rate](https://github.com/Shreyanshjain1008/DSA_Problems/tree/master/1934-confirmation-rate) |
 | [1965-employees-with-missing-information](https://github.com/Shreyanshjain1008/DSA_Problems/tree/master/1965-employees-with-missing-information) |
 <!---LeetCode Topics End-->
