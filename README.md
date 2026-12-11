@@ -643,4 +643,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1741-find-total-time-spent-by-each-employee](https://github.com/Shreyanshjain1008/DSA_Problems/tree/master/1741-find-total-time-spent-by-each-employee) |
 | [1934-confirmation-rate](https://github.com/Shreyanshjain1008/DSA_Problems/tree/master/1934-confirmation-rate) |
 | [1965-employees-with-missing-information](https://github.com/Shreyanshjain1008/DSA_Problems/tree/master/1965-employees-with-missing-information) |
+| [1978-employees-whose-manager-left-the-company](https://github.com/Shreyanshjain1008/DSA_Problems/tree/master/1978-employees-whose-manager-left-the-company) |
 <!---LeetCode Topics End-->
